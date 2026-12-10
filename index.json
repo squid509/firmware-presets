@@ -165,6 +165,7 @@
       "benlumley",
       "bensonk",
       "Betaflight",
+      "Black Bird FPV (Tune) / Saturn FPV (Preset)",
       "Black Bird FPV (Tune) / Saturn_FPV (Preset)",
       "BMSThomas",
       "Botgrinder",
@@ -182,6 +183,7 @@
       "Feisar",
       "Foxeer Harvey",
       "FPV_Cam",
+      "fpvdb",
       "FPVian",
       "Funkolius",
       "Garban",
@@ -233,6 +235,7 @@
       "166Hz",
       "1ms",
       "1S",
+      "1w",
       "2 in",
       "2 inch",
       "2.2 inch prop",
@@ -280,6 +283,7 @@
       "533",
       "55Hz",
       "5in",
+      "6",
       "6 inch",
       "6.67 ms",
       "6\"",
@@ -294,6 +298,7 @@
       "75mm",
       "7in",
       "8\"",
+      "800mw",
       "8in",
       "8S",
       "9\"",
@@ -424,6 +429,7 @@
       "FreshBread",
       "frsky",
       "Funkolius",
+      "funky",
       "fx2",
       "Garban",
       "geprc",
@@ -440,6 +446,7 @@
       "HDOSD",
       "HDZERO",
       "Headsup",
+      "hglrc",
       "HighKV",
       "hot",
       "HS5",
@@ -537,6 +544,7 @@
       "Race500",
       "Racing",
       "rad",
+      "rad mini",
       "ranging",
       "rates",
       "RC",
@@ -657,8 +665,10 @@
       "whooptopia",
       "world champion",
       "wtfos",
+      "x-frame",
       "YAROSFPV",
       "youtube",
+      "zeus",
       "zoe",
       "zoeFPV"
     ]
@@ -762,6 +772,26 @@
         "65mm",
         "tiny",
         "whoop"
+      ],
+      "author": "Chris Rosser",
+      "priority": 100
+    },
+    {
+      "fullPath": "presets/2025.12/filters/aos_rc/aos_6_filters.txt",
+      "hash": "a2b00258d89e8e841913d68c840968a3e746fe56bdb9396292eb38b76d591e56",
+      "title": "AOS 6 Filters",
+      "firmware_version": [
+        "2025.12"
+      ],
+      "category": "FILTERS",
+      "status": "COMMUNITY",
+      "keywords": [
+        "filter",
+        "filters",
+        "aos",
+        "chris",
+        "rosser",
+        "6"
       ],
       "author": "Chris Rosser",
       "priority": 100
@@ -1265,6 +1295,25 @@
       ],
       "author": "Nicholas Young (Fader FPV)",
       "priority": 10000
+    },
+    {
+      "fullPath": "presets/2025.12/rates/UAV_tech.txt",
+      "hash": "5d2de9886e667fff5db6079e6b93fb7c7552f8e9abe61c48ab8726794852e63d",
+      "title": "UAV Tech Rates (with Cinematic/Whoop Options)",
+      "firmware_version": [
+        "2025.12",
+        "2026.6"
+      ],
+      "category": "OTHER",
+      "status": "COMMUNITY",
+      "keywords": [
+        "whoop",
+        "freestyle",
+        "cinematic",
+        "HD"
+      ],
+      "author": "UAV Tech (Mark Spatz)",
+      "priority": 0
     },
     {
       "fullPath": "presets/2025.12/rc_link/defaults.txt",
@@ -2288,6 +2337,27 @@
       "priority": 1000000000000
     },
     {
+      "fullPath": "presets/2025.12/tune/aos_rc/aos_6_tune.txt",
+      "hash": "6bdd3cdbfe881b585aebd30b8fc75a61a8e38ce5aaf5641f3571756f5eb978c7",
+      "title": "AOS 6 tune by Chris Rosser",
+      "firmware_version": [
+        "2025.12"
+      ],
+      "category": "TUNE",
+      "status": "COMMUNITY",
+      "keywords": [
+        "aos",
+        "chris",
+        "rosser",
+        "pid",
+        "tune",
+        "6"
+      ],
+      "author": "Chris Rosser",
+      "force_options_review": true,
+      "priority": 1000000000000
+    },
+    {
       "fullPath": "presets/2025.12/tune/aos_rc/aos_7_tune.txt",
       "hash": "552b0fbd493e9e4d5c91840916f510c6f99076455ae81e8b0b7216f6c3d2d7b5",
       "title": "AOS 7 tune by Chris Rosser",
@@ -2593,7 +2663,7 @@
     },
     {
       "fullPath": "presets/2025.12/tune/aos_rc/aos_ul8_tune.txt",
-      "hash": "113f7f0af63bde93a6529a7e48af3fc790d9fd93a8ce7a3dc89dcaaa872af84c",
+      "hash": "e0100306ae949646f0137d47a25ce3ee44b8d975a36e4bcb0887f167cdd0bb24",
       "title": "AOS UL8 tune by Chris Rosser",
       "firmware_version": [
         "2025.12"
@@ -2637,7 +2707,7 @@
     },
     {
       "fullPath": "presets/2025.12/tune/blackbird_nextlevel.txt",
-      "hash": "53ea94140986c7e43f7b7fb92b9d0f7d342de6c6949bb75788953a11c2242dba",
+      "hash": "cc26fde586989b844fa05a041f1b798990fce14d7d8733f061baa267bb0e9944",
       "title": "Black Bird FPV | Next Level",
       "firmware_version": [
         "2025.12"
@@ -2654,7 +2724,7 @@
         "5 inch",
         "5\""
       ],
-      "author": "Black Bird FPV (Tune) / Saturn_FPV (Preset)",
+      "author": "Black Bird FPV (Tune) / Saturn FPV (Preset)",
       "priority": 1000000000000
     },
     {
@@ -2676,6 +2746,26 @@
       ],
       "author": "Betaflight",
       "priority": 0
+    },
+    {
+      "fullPath": "presets/2025.12/tune/Funkolius_Basher_X_Frame.txt",
+      "hash": "e8211b96ab249c5305a4f5655733661169eeb6729c3abde4d763e835e090ec06",
+      "title": "Funkolius - Basher X Frame",
+      "firmware_version": [
+        "2025.12"
+      ],
+      "category": "TUNE",
+      "status": "COMMUNITY",
+      "keywords": [
+        "freestyle",
+        "basher",
+        "x-frame",
+        "funky",
+        "Funkolius"
+      ],
+      "author": "Funkolius",
+      "force_options_review": false,
+      "priority": 1000000000000
     },
     {
       "fullPath": "presets/2025.12/tune/Funkolius_Impetus_Frame.txt",
@@ -3133,6 +3223,414 @@
       "priority": 1000000000000
     },
     {
+      "fullPath": "presets/2026.6/filters/aos_rc/aos_3.5_filters.txt",
+      "hash": "5763e517844d2e9cd5dac24f98875d2d493aaf38719045a31e1bcc67ea05309a",
+      "title": "AOS 3.5 Filters",
+      "firmware_version": [
+        "2026.6"
+      ],
+      "category": "FILTERS",
+      "status": "COMMUNITY",
+      "keywords": [
+        "filter",
+        "filters",
+        "aos",
+        "chris",
+        "rosser",
+        "3.5"
+      ],
+      "author": "Chris Rosser",
+      "priority": 100
+    },
+    {
+      "fullPath": "presets/2026.6/filters/aos_rc/aos_4_filters.txt",
+      "hash": "89b5d7311fc86f935134d4cbd492705821ccc55b700c313975bbd0727712f49f",
+      "title": "AOS 4 Filters",
+      "firmware_version": [
+        "2026.6"
+      ],
+      "category": "FILTERS",
+      "status": "COMMUNITY",
+      "keywords": [
+        "filter",
+        "filters",
+        "aos",
+        "chris",
+        "rosser",
+        "4"
+      ],
+      "author": "Chris Rosser",
+      "priority": 100
+    },
+    {
+      "fullPath": "presets/2026.6/filters/aos_rc/aos_5.5_filters.txt",
+      "hash": "8a4a705a47121baf577f3e07eb7cdeb2acc0d24242a7991e9603313a23069d49",
+      "title": "AOS 5.5 Filters",
+      "firmware_version": [
+        "2026.6"
+      ],
+      "category": "FILTERS",
+      "status": "COMMUNITY",
+      "keywords": [
+        "filter",
+        "filters",
+        "aos",
+        "chris",
+        "rosser",
+        "5.5"
+      ],
+      "author": "Chris Rosser",
+      "priority": 100
+    },
+    {
+      "fullPath": "presets/2026.6/filters/aos_rc/aos_5_filters.txt",
+      "hash": "1acca7dedda96c769b5c944de52b9c2df75bb5dfc428db90124ca5a93b4dc95b",
+      "title": "AOS 5 Filters",
+      "firmware_version": [
+        "2026.6"
+      ],
+      "category": "FILTERS",
+      "status": "COMMUNITY",
+      "keywords": [
+        "filter",
+        "filters",
+        "aos",
+        "chris",
+        "rosser",
+        "5"
+      ],
+      "author": "Chris Rosser",
+      "priority": 100
+    },
+    {
+      "fullPath": "presets/2026.6/filters/aos_rc/aos_65mm_filters.txt",
+      "hash": "0ff6b24cc46747de62d3feeb61f21ffd14cb461052497a04e8d19fb693859899",
+      "title": "AOS 65mm Filters",
+      "firmware_version": [
+        "2026.6"
+      ],
+      "category": "FILTERS",
+      "status": "EXPERIMENTAL",
+      "keywords": [
+        "filter",
+        "filters",
+        "aos",
+        "chris",
+        "rosser",
+        "65mm",
+        "tiny",
+        "whoop"
+      ],
+      "author": "Chris Rosser",
+      "priority": 100
+    },
+    {
+      "fullPath": "presets/2026.6/filters/aos_rc/aos_6_filters.txt",
+      "hash": "8c0661450a9de0987f42ce783bb55386678b712dc17a5a9de851be383c079bbc",
+      "title": "AOS 6 Filters",
+      "firmware_version": [
+        "2026.6"
+      ],
+      "category": "FILTERS",
+      "status": "COMMUNITY",
+      "keywords": [
+        "filter",
+        "filters",
+        "aos",
+        "chris",
+        "rosser",
+        "6"
+      ],
+      "author": "Chris Rosser",
+      "priority": 100
+    },
+    {
+      "fullPath": "presets/2026.6/filters/aos_rc/aos_7_filters.txt",
+      "hash": "e81147e427a717a43f8a8d9e584691c29b72e41209b016390406db83c37a7b4b",
+      "title": "AOS 7 Filters",
+      "firmware_version": [
+        "2026.6"
+      ],
+      "category": "FILTERS",
+      "status": "COMMUNITY",
+      "keywords": [
+        "filter",
+        "filters",
+        "aos",
+        "chris",
+        "rosser",
+        "7"
+      ],
+      "author": "Chris Rosser",
+      "priority": 100
+    },
+    {
+      "fullPath": "presets/2026.6/filters/aos_rc/aos_cine20_filters.txt",
+      "hash": "4be5b864f6f495ab4ae0a13be244009e60e92a9f32f26df5e5571d8fa207e712",
+      "title": "AOS Cine20 Filters",
+      "firmware_version": [
+        "2026.6"
+      ],
+      "category": "FILTERS",
+      "status": "COMMUNITY",
+      "keywords": [
+        "filter",
+        "filters",
+        "aos",
+        "chris",
+        "rosser",
+        "cine",
+        "20"
+      ],
+      "author": "Chris Rosser",
+      "priority": 100
+    },
+    {
+      "fullPath": "presets/2026.6/filters/aos_rc/aos_cine25_filters.txt",
+      "hash": "21528b449dbc287f920c1ac95898228c0e93cb60579ae855ff78bc85522f5deb",
+      "title": "AOS Cine25 Filters",
+      "firmware_version": [
+        "2026.6"
+      ],
+      "category": "FILTERS",
+      "status": "COMMUNITY",
+      "keywords": [
+        "filter",
+        "filters",
+        "aos",
+        "chris",
+        "rosser",
+        "cine",
+        "25"
+      ],
+      "author": "Chris Rosser",
+      "priority": 100
+    },
+    {
+      "fullPath": "presets/2026.6/filters/aos_rc/aos_cine30_filters.txt",
+      "hash": "7348d7b866016b577e5fc408f4c536ef103f712d7a0c4204a09e970505d2bd36",
+      "title": "AOS Cine30 Filters",
+      "firmware_version": [
+        "2026.6"
+      ],
+      "category": "FILTERS",
+      "status": "COMMUNITY",
+      "keywords": [
+        "filter",
+        "filters",
+        "aos",
+        "chris",
+        "rosser",
+        "cine",
+        "30"
+      ],
+      "author": "Chris Rosser",
+      "priority": 100
+    },
+    {
+      "fullPath": "presets/2026.6/filters/aos_rc/aos_cine35_filters.txt",
+      "hash": "e875e7dbfd3e3e4b661bae1bf25fc3b6b083d31b168132baf313287f544d6c7d",
+      "title": "AOS Cine35 Filters",
+      "firmware_version": [
+        "2026.6"
+      ],
+      "category": "FILTERS",
+      "status": "COMMUNITY",
+      "keywords": [
+        "filter",
+        "filters",
+        "aos",
+        "chris",
+        "rosser",
+        "cine",
+        "35"
+      ],
+      "author": "Chris Rosser",
+      "priority": 100
+    },
+    {
+      "fullPath": "presets/2026.6/filters/aos_rc/aos_cine40_filters.txt",
+      "hash": "d35851d4cedeaab069a8bff6247bff6619782a5a5425ebbae0360c22bc2b6b2f",
+      "title": "AOS Cine40 Filters",
+      "firmware_version": [
+        "2026.6"
+      ],
+      "category": "FILTERS",
+      "status": "COMMUNITY",
+      "keywords": [
+        "filter",
+        "filters",
+        "aos",
+        "chris",
+        "rosser",
+        "cine",
+        "40"
+      ],
+      "author": "Chris Rosser",
+      "priority": 100
+    },
+    {
+      "fullPath": "presets/2026.6/filters/aos_rc/aos_cine80_filters.txt",
+      "hash": "e1ad5309b60ac59768adb202e1fe460495e0bb0ab923427a7fcb6b29f4836130",
+      "title": "AOS Cine80 Filters",
+      "firmware_version": [
+        "2026.6"
+      ],
+      "category": "FILTERS",
+      "status": "COMMUNITY",
+      "keywords": [
+        "filter",
+        "filters",
+        "aos",
+        "chris",
+        "rosser",
+        "cine80"
+      ],
+      "author": "Chris Rosser",
+      "priority": 100
+    },
+    {
+      "fullPath": "presets/2026.6/filters/aos_rc/aos_hs5_filters.txt",
+      "hash": "8e5bdf3a02bde0a88d3824611fd88401783e0c9cdf7043c8d520937614213211",
+      "title": "AOS HS5 200mph Filters",
+      "firmware_version": [
+        "2026.6"
+      ],
+      "category": "FILTERS",
+      "status": "EXPERIMENTAL",
+      "keywords": [
+        "filter",
+        "filters",
+        "aos",
+        "chris",
+        "rosser",
+        "HS5"
+      ],
+      "author": "Chris Rosser",
+      "priority": 100
+    },
+    {
+      "fullPath": "presets/2026.6/filters/aos_rc/aos_lr5_filters.txt",
+      "hash": "a560ae6f28e0ae9bd154701b74bcafffd30c9dd3d209a327d5ae46890b0f5ed9",
+      "title": "AOS LR5 Filters",
+      "firmware_version": [
+        "2026.6"
+      ],
+      "category": "FILTERS",
+      "status": "COMMUNITY",
+      "keywords": [
+        "filter",
+        "filters",
+        "aos",
+        "chris",
+        "rosser",
+        "lr5"
+      ],
+      "author": "Chris Rosser",
+      "priority": 100
+    },
+    {
+      "fullPath": "presets/2026.6/filters/aos_rc/aos_t3_filters.txt",
+      "hash": "a98773c09ced03dc933e89d594f5622536e49265ec8a4056ebf4fcac8a12768c",
+      "title": "AOS T3 Filters",
+      "firmware_version": [
+        "2026.6"
+      ],
+      "category": "FILTERS",
+      "status": "COMMUNITY",
+      "keywords": [
+        "filter",
+        "filters",
+        "aos",
+        "chris",
+        "rosser",
+        "T3",
+        "3"
+      ],
+      "author": "Chris Rosser",
+      "priority": 100
+    },
+    {
+      "fullPath": "presets/2026.6/filters/aos_rc/aos_ul10_filters.txt",
+      "hash": "32d37712eda9754f880e9f990b9e009a1c002ba7c325ef3797bddb5189124a57",
+      "title": "AOS UL10 Filters",
+      "firmware_version": [
+        "2026.6"
+      ],
+      "category": "FILTERS",
+      "status": "COMMUNITY",
+      "keywords": [
+        "filter",
+        "filters",
+        "aos",
+        "chris",
+        "rosser",
+        "ul10"
+      ],
+      "author": "Chris Rosser",
+      "priority": 100
+    },
+    {
+      "fullPath": "presets/2026.6/filters/aos_rc/aos_ul5_filters.txt",
+      "hash": "922f1f4c60c7bb9ffa97fd16d3c3b85e816dacb6c005f029f7e38285899c5c88",
+      "title": "AOS UL5 Filters",
+      "firmware_version": [
+        "2026.6"
+      ],
+      "category": "FILTERS",
+      "status": "COMMUNITY",
+      "keywords": [
+        "filter",
+        "filters",
+        "aos",
+        "chris",
+        "rosser",
+        "ul5"
+      ],
+      "author": "Chris Rosser",
+      "priority": 100
+    },
+    {
+      "fullPath": "presets/2026.6/filters/aos_rc/aos_ul7_filters.txt",
+      "hash": "7324e8580a19e6ef49d498bd5d561a77c8ad90b2681f2f72cf1beb16342648d4",
+      "title": "AOS UL7 Filters",
+      "firmware_version": [
+        "2026.6"
+      ],
+      "category": "FILTERS",
+      "status": "COMMUNITY",
+      "keywords": [
+        "filter",
+        "filters",
+        "aos",
+        "chris",
+        "rosser",
+        "ul7"
+      ],
+      "author": "Chris Rosser",
+      "priority": 100
+    },
+    {
+      "fullPath": "presets/2026.6/filters/aos_rc/aos_ul8_filters.txt",
+      "hash": "167f1078d741571dd8dfb89e4f931024d5701138a234813fc49ea08fbfc8c96c",
+      "title": "AOS UL8 Filters",
+      "firmware_version": [
+        "2026.6"
+      ],
+      "category": "FILTERS",
+      "status": "COMMUNITY",
+      "keywords": [
+        "filter",
+        "filters",
+        "aos",
+        "chris",
+        "rosser",
+        "ul8"
+      ],
+      "author": "Chris Rosser",
+      "priority": 100
+    },
+    {
       "fullPath": "presets/2026.6/filters/defaults.txt",
       "hash": "451ab11bcda2d1ce7b34e96b4bf49a18240a48dd7a76c1c8cd7a2311fe772d7f",
       "title": "Default 2026.6 Filter settings",
@@ -3207,7 +3705,7 @@
     },
     {
       "fullPath": "presets/2026.6/osd/Squid509 OSD F5Split.txt",
-      "hash": "a67fbda9aa697d47f4556bbe0a0fa7102ee6cafaca0d9eeb53f0fb4f075a851d",
+      "hash": "11d4c89d7dc0ee2c0cbe6ec192bad7c85f9223d8738b71f2f475fbb73fb1ecce",
       "title": "Squid509 OSD F5Split",
       "firmware_version": [
         "2026.6"
@@ -3297,6 +3795,26 @@
       ],
       "author": "Betaflight",
       "priority": 0
+    },
+    {
+      "fullPath": "presets/2026.6/rates/AOS_rates.txt",
+      "hash": "40f78ff5fad58e77c5040fd8f9d76bc7af7fc9acceb554fd50a921439a892c0a",
+      "title": "AOS Rates",
+      "firmware_version": [
+        "2026.6"
+      ],
+      "category": "RATES",
+      "status": "COMMUNITY",
+      "keywords": [
+        "youtube",
+        "aos",
+        "freestyle",
+        "cinematic",
+        "chris",
+        "rosser"
+      ],
+      "author": "Chris Rosser",
+      "priority": 10000
     },
     {
       "fullPath": "presets/2026.6/rates/defaults.txt",
@@ -3800,6 +4318,481 @@
       "priority": 10000000000
     },
     {
+      "fullPath": "presets/2026.6/tune/aos_rc/aos_3.5_tune.txt",
+      "hash": "ac30a0e9da46ec5ea31e609d18bcb35010bb13de9a62c414fd872f8e794d7afc",
+      "title": "AOS 3.5 tune by Chris Rosser",
+      "firmware_version": [
+        "2026.6"
+      ],
+      "category": "TUNE",
+      "status": "COMMUNITY",
+      "keywords": [
+        "aos",
+        "chris",
+        "rosser",
+        "pid",
+        "tune",
+        "3.5"
+      ],
+      "author": "Chris Rosser",
+      "force_options_review": true,
+      "priority": 1000000000000
+    },
+    {
+      "fullPath": "presets/2026.6/tune/aos_rc/aos_4_tune.txt",
+      "hash": "7a61491dead899b3fa27d14f2adaee66a4b8d3433aa6bb938610171823660c85",
+      "title": "AOS 4 tune by Chris Rosser",
+      "firmware_version": [
+        "2026.6"
+      ],
+      "category": "TUNE",
+      "status": "COMMUNITY",
+      "keywords": [
+        "aos",
+        "chris",
+        "rosser",
+        "pid",
+        "tune",
+        "4"
+      ],
+      "author": "Chris Rosser",
+      "force_options_review": true,
+      "priority": 1000000000000
+    },
+    {
+      "fullPath": "presets/2026.6/tune/aos_rc/aos_5.5_tune.txt",
+      "hash": "7c05fdd6ce4c582900602b758b2dfba582f8ecbad373c94a5eda1758c75ec0a5",
+      "title": "AOS 5.5 tune by Chris Rosser",
+      "firmware_version": [
+        "2026.6"
+      ],
+      "category": "TUNE",
+      "status": "COMMUNITY",
+      "keywords": [
+        "aos",
+        "chris",
+        "rosser",
+        "pid",
+        "tune",
+        "5.5"
+      ],
+      "author": "Chris Rosser",
+      "force_options_review": true,
+      "priority": 1000000000000
+    },
+    {
+      "fullPath": "presets/2026.6/tune/aos_rc/aos_5_tune.txt",
+      "hash": "e49b8454dae0bb72f3638182b5d0d998ec7e6f006f132155a689a5a596cce98f",
+      "title": "AOS 5 tune by Chris Rosser",
+      "firmware_version": [
+        "2026.6"
+      ],
+      "category": "TUNE",
+      "status": "COMMUNITY",
+      "keywords": [
+        "aos",
+        "chris",
+        "rosser",
+        "pid",
+        "tune",
+        "5"
+      ],
+      "author": "Chris Rosser",
+      "force_options_review": true,
+      "priority": 1000000000000
+    },
+    {
+      "fullPath": "presets/2026.6/tune/aos_rc/aos_65mm_tune.txt",
+      "hash": "6783fc4e49a0691d196a7f8ebe835de43fd239ace71fec18b6789f5b716e9f59",
+      "title": "65mm Tiny whoop tune by Chris Rosser",
+      "firmware_version": [
+        "2026.6"
+      ],
+      "category": "TUNE",
+      "status": "EXPERIMENTAL",
+      "keywords": [
+        "aos",
+        "chris",
+        "rosser",
+        "pid",
+        "tune",
+        "65mm",
+        "tiny",
+        "whoop"
+      ],
+      "author": "Chris Rosser",
+      "force_options_review": true,
+      "priority": 1000000000000
+    },
+    {
+      "fullPath": "presets/2026.6/tune/aos_rc/aos_6_tune.txt",
+      "hash": "ca3f0675b24cb89790b5364f8f4499bae3761071ab67e7523abaa0f9e9b532d1",
+      "title": "AOS 6 tune by Chris Rosser",
+      "firmware_version": [
+        "2026.6"
+      ],
+      "category": "TUNE",
+      "status": "COMMUNITY",
+      "keywords": [
+        "aos",
+        "chris",
+        "rosser",
+        "pid",
+        "tune",
+        "6"
+      ],
+      "author": "Chris Rosser",
+      "force_options_review": true,
+      "priority": 1000000000000
+    },
+    {
+      "fullPath": "presets/2026.6/tune/aos_rc/aos_7_tune.txt",
+      "hash": "55b8dafc36661434e47a2801ad3e524f8887ca8b7433b7a58ac521a07df2ecbb",
+      "title": "AOS 7 tune by Chris Rosser",
+      "firmware_version": [
+        "2026.6"
+      ],
+      "category": "TUNE",
+      "status": "COMMUNITY",
+      "keywords": [
+        "aos",
+        "chris",
+        "rosser",
+        "pid",
+        "tune",
+        "7"
+      ],
+      "author": "Chris Rosser",
+      "force_options_review": true,
+      "priority": 1000000000000
+    },
+    {
+      "fullPath": "presets/2026.6/tune/aos_rc/aos_cine20_tune.txt",
+      "hash": "79e2b7d49864b3dc211125f8914b5859bd45636841db0ee379f0247484341522",
+      "title": "AOS Cine20 tune by Chris Rosser",
+      "firmware_version": [
+        "2026.6"
+      ],
+      "category": "TUNE",
+      "status": "COMMUNITY",
+      "keywords": [
+        "aos",
+        "chris",
+        "rosser",
+        "pid",
+        "tune",
+        "cine",
+        "20"
+      ],
+      "author": "Chris Rosser",
+      "force_options_review": true,
+      "priority": 1000000000000
+    },
+    {
+      "fullPath": "presets/2026.6/tune/aos_rc/aos_cine25_tune.txt",
+      "hash": "f4f8dddbd923b75c6587e749b943ad5c7be6d55b0f1dd1171cfa22a7cd9db911",
+      "title": "AOS Cine25 tune by Chris Rosser",
+      "firmware_version": [
+        "2026.6"
+      ],
+      "category": "TUNE",
+      "status": "COMMUNITY",
+      "keywords": [
+        "aos",
+        "chris",
+        "rosser",
+        "pid",
+        "tune",
+        "cine",
+        "25"
+      ],
+      "author": "Chris Rosser",
+      "force_options_review": true,
+      "priority": 1000000000000
+    },
+    {
+      "fullPath": "presets/2026.6/tune/aos_rc/aos_cine30_tune.txt",
+      "hash": "2c26c9bf87dd2ba004057ab30c78b5345ede448adad0e8563d0b0151553c8dcc",
+      "title": "AOS Cine30 tune by Chris Rosser",
+      "firmware_version": [
+        "2026.6"
+      ],
+      "category": "TUNE",
+      "status": "COMMUNITY",
+      "keywords": [
+        "aos",
+        "chris",
+        "rosser",
+        "pid",
+        "tune",
+        "cine",
+        "30"
+      ],
+      "author": "Chris Rosser",
+      "force_options_review": true,
+      "priority": 1000000000000
+    },
+    {
+      "fullPath": "presets/2026.6/tune/aos_rc/aos_cine35_tune.txt",
+      "hash": "e4119a6a4d1b7f1999cfe955041ad4225bd886d17879fa6b7756f4e0f76b7be5",
+      "title": "AOS Cine35 tune by Chris Rosser",
+      "firmware_version": [
+        "2026.6"
+      ],
+      "category": "TUNE",
+      "status": "COMMUNITY",
+      "keywords": [
+        "aos",
+        "chris",
+        "rosser",
+        "pid",
+        "tune",
+        "cine35"
+      ],
+      "author": "Chris Rosser",
+      "force_options_review": true,
+      "priority": 1000000000000
+    },
+    {
+      "fullPath": "presets/2026.6/tune/aos_rc/aos_cine40_tune.txt",
+      "hash": "f7abf8dbae052a4f7f2bf9dccfb799c493e7087facfd54db1c45005a1a249f2a",
+      "title": "AOS Cine40 tune by Chris Rosser",
+      "firmware_version": [
+        "2026.6"
+      ],
+      "category": "TUNE",
+      "status": "COMMUNITY",
+      "keywords": [
+        "aos",
+        "chris",
+        "rosser",
+        "pid",
+        "tune",
+        "cine",
+        "40"
+      ],
+      "author": "Chris Rosser",
+      "force_options_review": true,
+      "priority": 1000000000000
+    },
+    {
+      "fullPath": "presets/2026.6/tune/aos_rc/aos_cine80_tune.txt",
+      "hash": "cf032ab21be4583d9120549f1c663fadb5d48a6b9bd929f30213b429d94d0695",
+      "title": "AOS Cine80 tune by Chris Rosser",
+      "firmware_version": [
+        "2026.6"
+      ],
+      "category": "TUNE",
+      "status": "COMMUNITY",
+      "keywords": [
+        "aos",
+        "chris",
+        "rosser",
+        "pid",
+        "tune",
+        "cine80"
+      ],
+      "author": "Chris Rosser",
+      "force_options_review": true,
+      "priority": 1000000000000
+    },
+    {
+      "fullPath": "presets/2026.6/tune/aos_rc/aos_hdzero_aio5_65mm.txt",
+      "hash": "48bc5c31bd53655d8706cf6275b8b4c7fe265dc9407f3adc9cb629cf90d1efc2",
+      "title": "HDZERO AIO5 65mm Whoop tune by Chris Rosser",
+      "firmware_version": [
+        "2026.6"
+      ],
+      "category": "TUNE",
+      "status": "EXPERIMENTAL",
+      "keywords": [
+        "aos",
+        "chris",
+        "rosser",
+        "pid",
+        "tune",
+        "65mm",
+        "tiny",
+        "whoop",
+        "hdzero",
+        "aio",
+        "aio5"
+      ],
+      "author": "Chris Rosser",
+      "force_options_review": true,
+      "priority": 1000000000000
+    },
+    {
+      "fullPath": "presets/2026.6/tune/aos_rc/aos_hs5_tune.txt",
+      "hash": "e1c09962a1ed5d03ced26dab599472a8777e79e562dd0d68c8fa87a369e0df47",
+      "title": "AOS HS5 200mph tune by Chris Rosser",
+      "firmware_version": [
+        "2026.6"
+      ],
+      "category": "TUNE",
+      "status": "EXPERIMENTAL",
+      "keywords": [
+        "aos",
+        "chris",
+        "rosser",
+        "pid",
+        "tune",
+        "HS5"
+      ],
+      "author": "Chris Rosser",
+      "force_options_review": true,
+      "priority": 1000000000000
+    },
+    {
+      "fullPath": "presets/2026.6/tune/aos_rc/aos_lr5_tune.txt",
+      "hash": "4eb343b2d256fecb704009c8b67a20b7f54ffa58712cdf016a83828663624471",
+      "title": "AOS LR5 tune by Chris Rosser",
+      "firmware_version": [
+        "2026.6"
+      ],
+      "category": "TUNE",
+      "status": "COMMUNITY",
+      "keywords": [
+        "aos",
+        "chris",
+        "rosser",
+        "pid",
+        "tune",
+        "lr5"
+      ],
+      "author": "Chris Rosser",
+      "force_options_review": true,
+      "priority": 1000000000000
+    },
+    {
+      "fullPath": "presets/2026.6/tune/aos_rc/aos_t3_tune.txt",
+      "hash": "8bf334c6f52ec360152d8ffb405d6aae31c79d6cd72ef3b3a84e6b0dd3c223fd",
+      "title": "AOS T3 tune by Chris Rosser",
+      "firmware_version": [
+        "2026.6"
+      ],
+      "category": "TUNE",
+      "status": "COMMUNITY",
+      "keywords": [
+        "aos",
+        "chris",
+        "rosser",
+        "pid",
+        "tune",
+        "T3",
+        "3"
+      ],
+      "author": "Chris Rosser",
+      "force_options_review": true,
+      "priority": 1000000000000
+    },
+    {
+      "fullPath": "presets/2026.6/tune/aos_rc/aos_ul10_tune.txt",
+      "hash": "1114ffa5dd67ef04886f6760cb1136a4371143148027185356c8c808cf975347",
+      "title": "AOS UL10 tune by Chris Rosser",
+      "firmware_version": [
+        "2026.6"
+      ],
+      "category": "TUNE",
+      "status": "COMMUNITY",
+      "keywords": [
+        "aos",
+        "chris",
+        "rosser",
+        "pid",
+        "tune",
+        "ul10"
+      ],
+      "author": "Chris Rosser",
+      "force_options_review": true,
+      "priority": 1000000000000
+    },
+    {
+      "fullPath": "presets/2026.6/tune/aos_rc/aos_ul5_tune.txt",
+      "hash": "f560d45fa08b295188a77a38aab9b0c3785cfdcdf74146410b998ed3f81016ba",
+      "title": "AOS UL5 tune by Chris Rosser",
+      "firmware_version": [
+        "2026.6"
+      ],
+      "category": "TUNE",
+      "status": "COMMUNITY",
+      "keywords": [
+        "aos",
+        "chris",
+        "rosser",
+        "pid",
+        "tune",
+        "ul5"
+      ],
+      "author": "Chris Rosser",
+      "force_options_review": true,
+      "priority": 1000000000000
+    },
+    {
+      "fullPath": "presets/2026.6/tune/aos_rc/aos_ul7_tune.txt",
+      "hash": "d0df78c069cf2be68a3f186a990fa63d82a32ce260959ebe4b1c83880c4a232a",
+      "title": "AOS UL7 tune by Chris Rosser",
+      "firmware_version": [
+        "2026.6"
+      ],
+      "category": "TUNE",
+      "status": "COMMUNITY",
+      "keywords": [
+        "aos",
+        "chris",
+        "rosser",
+        "pid",
+        "tune",
+        "ul7"
+      ],
+      "author": "Chris Rosser",
+      "force_options_review": true,
+      "priority": 1000000000000
+    },
+    {
+      "fullPath": "presets/2026.6/tune/aos_rc/aos_ul8_tune.txt",
+      "hash": "13a31f1c947137c397e65cbb81bb0f2eb5c7e7dad65267c0a15c887c6cc5bb13",
+      "title": "AOS UL8 tune by Chris Rosser",
+      "firmware_version": [
+        "2026.6"
+      ],
+      "category": "TUNE",
+      "status": "COMMUNITY",
+      "keywords": [
+        "aos",
+        "chris",
+        "rosser",
+        "pid",
+        "tune",
+        "ul8"
+      ],
+      "author": "Chris Rosser",
+      "force_options_review": true,
+      "priority": 1000000000000
+    },
+    {
+      "fullPath": "presets/2026.6/tune/blackbird_nextlevel.txt",
+      "hash": "cef9faa668aaf22d4e6bb8b4eac5d2cf7a4c824a7011b2d4099b7ba00edf00a7",
+      "title": "Black Bird FPV | Next Level",
+      "firmware_version": [
+        "2026.6"
+      ],
+      "category": "TUNE",
+      "status": "EXPERIMENTAL",
+      "keywords": [
+        "Black Bird FPV",
+        "Blackbird",
+        "Next Level",
+        "SBANG",
+        "6S",
+        "Freestyle",
+        "5 inch",
+        "5\""
+      ],
+      "author": "Black Bird FPV (Tune) / Saturn FPV (Preset)",
+      "priority": 1000000000000
+    },
+    {
       "fullPath": "presets/2026.6/tune/defaults.txt",
       "hash": "e03f4f2c3542d6539dc917d831a3e9bb23f841838b31158d05dbe50f95b6f9e3",
       "title": "Betaflight 2026.6 TUNE defaults",
@@ -3818,6 +4811,26 @@
       ],
       "author": "Betaflight",
       "priority": 0
+    },
+    {
+      "fullPath": "presets/2026.6/tune/Funkolius_Basher_X_Frame.txt",
+      "hash": "88c3163af2b17fe7a21b9590e399676d2ac8d958523a59ce9a2cfe81cd61c8ca",
+      "title": "Funkolius - Basher X Frame",
+      "firmware_version": [
+        "2026.6"
+      ],
+      "category": "TUNE",
+      "status": "COMMUNITY",
+      "keywords": [
+        "freestyle",
+        "basher",
+        "x-frame",
+        "funky",
+        "Funkolius"
+      ],
+      "author": "Funkolius",
+      "force_options_review": false,
+      "priority": 1000000000000
     },
     {
       "fullPath": "presets/2026.6/tune/Funkolius_Impetus_Frame.txt",
@@ -3953,6 +4966,41 @@
         "7\""
       ],
       "author": "SupaflyFPV",
+      "priority": 1000000000000
+    },
+    {
+      "fullPath": "presets/2026.6/tune/uav_tech/UAV_tech_10in.txt",
+      "hash": "694edd8c50ca007a89d11f58379b96affe32030b06a442e6db73328cf37708bc",
+      "title": "UAV Tech - 10\" (1400-1700g | 31xx motors)",
+      "firmware_version": [
+        "2026.6"
+      ],
+      "category": "TUNE",
+      "status": "COMMUNITY",
+      "keywords": [
+        "4S",
+        "6S",
+        "10in",
+        "10\"",
+        "freestyle"
+      ],
+      "author": "UAV Tech (Mark Spatz)",
+      "priority": 1000000000000
+    },
+    {
+      "fullPath": "presets/2026.6/tune/uav_tech/UAV_tech_GoFilm20.txt",
+      "hash": "b54dbba693dbd3c42432175d9b88ff3f8641c6d836ba78a973cb9e04ab661d17",
+      "title": "Caddx BNF Gofilm 20",
+      "firmware_version": [
+        "2026.6"
+      ],
+      "category": "TUNE",
+      "status": "COMMUNITY",
+      "keywords": [
+        "Caddx",
+        "Gofilm20"
+      ],
+      "author": "UAV Tech (Mark Spatz)",
       "priority": 1000000000000
     },
     {
@@ -7040,6 +8088,32 @@
       "priority": 1000000
     },
     {
+      "fullPath": "presets/4.3/vtx/GepRC_RAD_Mini_1W.txt",
+      "hash": "b126e82dfb9462d9cbc0ed72363d83f3b575c0f7ec99b1633dbc7d7255053886",
+      "title": "GEPRC RAD MINI 5.8G 1W VTX Table",
+      "firmware_version": [
+        "4.2",
+        "4.3",
+        "4.4",
+        "4.5",
+        "2025.12",
+        "2026.6"
+      ],
+      "category": "VTX",
+      "status": "COMMUNITY",
+      "keywords": [
+        "vtx",
+        "vtx table",
+        "vtxtable",
+        "geprc",
+        "rad",
+        "rad mini",
+        "1w"
+      ],
+      "author": "fpvdb",
+      "priority": 1000000
+    },
+    {
       "fullPath": "presets/4.3/vtx/HDZero.txt",
       "hash": "37a652666691aecde28cdabf472678cc91e24845ed56a47a082608b878d49b0c",
       "title": "HDZero VTXs",
@@ -7066,6 +8140,31 @@
       ],
       "author": "sugarK",
       "force_options_review": true,
+      "priority": 1000000
+    },
+    {
+      "fullPath": "presets/4.3/vtx/HGLRC_Zeus_800mW.txt",
+      "hash": "10ec8edc88bfbf2a4a0cf9c4b5f3b068e9cfa3e0b5071412b36a63eee1056819",
+      "title": "HGLRC Zeus 800mW VTX Table",
+      "firmware_version": [
+        "4.2",
+        "4.3",
+        "4.4",
+        "4.5",
+        "2025.12",
+        "2026.6"
+      ],
+      "category": "VTX",
+      "status": "COMMUNITY",
+      "keywords": [
+        "vtx",
+        "vtx table",
+        "vtxtable",
+        "hglrc",
+        "zeus",
+        "800mw"
+      ],
+      "author": "fpvdb",
       "priority": 1000000
     },
     {
@@ -8461,6 +9560,26 @@
       "priority": 1000000000000
     },
     {
+      "fullPath": "presets/4.4/tune/Funkolius_Basher_X_Frame.txt",
+      "hash": "c6256050322a9d4ac2905c9b6b0e6f9ad066283e75e01e8df83f2ea52da006d4",
+      "title": "Funkolius - Basher X Frame",
+      "firmware_version": [
+        "4.4"
+      ],
+      "category": "TUNE",
+      "status": "COMMUNITY",
+      "keywords": [
+        "freestyle",
+        "basher",
+        "x-frame",
+        "funky",
+        "Funkolius"
+      ],
+      "author": "Funkolius",
+      "force_options_review": false,
+      "priority": 1000000000000
+    },
+    {
       "fullPath": "presets/4.4/tune/karate/karate_brushless_whoop.txt",
       "hash": "107b213e96977c35f94618c6228c7989db84d19131ff3e0719d18577832b26e5",
       "title": "Karate brushless whoop",
@@ -9335,6 +10454,26 @@
         "65mm",
         "tiny",
         "whoop"
+      ],
+      "author": "Chris Rosser",
+      "priority": 100
+    },
+    {
+      "fullPath": "presets/4.5/filters/aos_rc/aos_6_filters.txt",
+      "hash": "3db83c02823af519f4ca90a9e074aa90f13cf6746937b49070fe693fde6503b0",
+      "title": "AOS 6 Filters",
+      "firmware_version": [
+        "4.5"
+      ],
+      "category": "FILTERS",
+      "status": "COMMUNITY",
+      "keywords": [
+        "filter",
+        "filters",
+        "aos",
+        "chris",
+        "rosser",
+        "6"
       ],
       "author": "Chris Rosser",
       "priority": 100
@@ -10381,6 +11520,27 @@
       "priority": 1000000000000
     },
     {
+      "fullPath": "presets/4.5/tune/aos_rc/aos_6_tune.txt",
+      "hash": "e8b2f007ccfd22e1a5ed199df001004bbbd4f1207f65d7c8018160868d7504c4",
+      "title": "AOS 6 tune by Chris Rosser",
+      "firmware_version": [
+        "4.5"
+      ],
+      "category": "TUNE",
+      "status": "COMMUNITY",
+      "keywords": [
+        "aos",
+        "chris",
+        "rosser",
+        "pid",
+        "tune",
+        "6"
+      ],
+      "author": "Chris Rosser",
+      "force_options_review": true,
+      "priority": 1000000000000
+    },
+    {
       "fullPath": "presets/4.5/tune/aos_rc/aos_7_tune.txt",
       "hash": "ddb49289ed6cbfb12219d2bd27c0a634c3904b89fb6ee3ad0968771f7791c05a",
       "title": "AOS 7 tune by Chris Rosser",
@@ -10686,7 +11846,7 @@
     },
     {
       "fullPath": "presets/4.5/tune/aos_rc/aos_ul8_tune.txt",
-      "hash": "14bcaa0535c360393c56d5d628304e669982ee3f322b9648e2cd244f9c63ae28",
+      "hash": "e4f926027163f212ab7e9ee6385a014d0296c1257769fee89bd367a1c5d8ec48",
       "title": "AOS UL8 tune by Chris Rosser",
       "firmware_version": [
         "4.5"
@@ -10896,6 +12056,26 @@
         "5\""
       ],
       "author": "Ivan Efimov (Limon)",
+      "priority": 1000000000000
+    },
+    {
+      "fullPath": "presets/4.5/tune/Funkolius_Basher_X_Frame.txt",
+      "hash": "532f78473c0b032c920a3c888dc25a0d7f039957f21dbed8feb6593112634248",
+      "title": "Funkolius - Basher X Frame",
+      "firmware_version": [
+        "4.5"
+      ],
+      "category": "TUNE",
+      "status": "COMMUNITY",
+      "keywords": [
+        "freestyle",
+        "basher",
+        "x-frame",
+        "funky",
+        "Funkolius"
+      ],
+      "author": "Funkolius",
+      "force_options_review": false,
       "priority": 1000000000000
     },
     {
